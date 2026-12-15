@@ -19,7 +19,7 @@
     <!-- Ursprünglich Pinning gegen die als anfällig gemeldete Version 2.1.11 (GHSA-2m69-gcr7-jv3q);
          EF Core 11 verlangt transitiv >= 3.0.5, daher auf die 3.x-Linie gehoben. -->
     <PackageVersion Include="SQLitePCLRaw.bundle_e_sqlite3" Version="3.0.5" />
-    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="17.14.2" />
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
     <PackageVersion Include="xunit" Version="2.9.3" />
     <PackageVersion Include="xunit.runner.visualstudio" Version="3.1.5" />
     <PackageVersion Include="coverlet.collector" Version="6.0.4" />
