@@ -8,14 +8,14 @@
     <!-- MAUI-Version explizit festgelegt, unabhängig von der installierten Workload (Standard wäre MauiWorkloadVersion):
     Microsoft.Maui.* (Controls, Core, Essentials, Resizetizer) kommen so in jedem Job in derselben Version aus NuGet.
     Ab 10.0.60 fordert MediaPicker.PhotoAsync auf iOS für die Aufnahme keine PhotosAddOnly-Berechtigung mehr an (dotnet/maui#34287), siehe ADR 0016. -->
-    <MauiVersion>11.0.10</MauiVersion>
+    <MauiVersion>11.0.20</MauiVersion>
   </PropertyGroup>
 
   <ItemGroup>
     <PackageVersion Include="Microsoft.Maui.Controls" Version="$(MauiVersion)" />
-    <PackageVersion Include="Microsoft.Extensions.Logging.Debug" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.EntityFrameworkCore.Sqlite" Version="11.0.0" />
-    <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.Extensions.Logging.Debug" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.Sqlite" Version="11.0.1" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="11.0.1" />
     <!-- Ursprünglich Pinning gegen die als anfällig gemeldete Version 2.1.11 (GHSA-2m69-gcr7-jv3q);
          EF Core 11 verlangt transitiv >= 3.0.5, daher auf die 3.x-Linie gehoben. -->
     <PackageVersion Include="SQLitePCLRaw.bundle_e_sqlite3" Version="3.0.5" />
@@ -25,7 +25,7 @@
     <PackageVersion Include="coverlet.collector" Version="6.0.4" />
     <PackageVersion Include="FlaUI.Core" Version="5.0.0" />
     <PackageVersion Include="FlaUI.UIA3" Version="5.0.0" />
-    <PackageVersion Include="Microsoft.Data.Sqlite" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.Data.Sqlite" Version="11.0.1" />
   </ItemGroup>
 
 </Project>
